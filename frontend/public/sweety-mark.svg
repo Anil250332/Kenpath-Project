@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Sweety</title>
+  <rect width="64" height="64" rx="16" fill="#123D32"/>
+  <path fill="#BDF5B2" d="M32 9c-4.3 6.8-17 19.6-17 29a17 17 0 0 0 34 0C49 28.6 36.3 15.8 32 9Z"/>
+  <path fill="none" stroke="#123D32" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="m22 41 6-6 5 4 7-9"/>
+  <circle cx="40" cy="30" r="2.75" fill="#123D32"/>
+</svg>
