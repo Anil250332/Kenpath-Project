@@ -6,6 +6,8 @@ Sweety is a personal blood glucose tracker. Users can record up to four readings
 
 [Landing page](docs/screenshots/landing.png) · [Mobile landing page](docs/screenshots/mobile-landing.png) · [Glucose reports](docs/screenshots/reports.png)
 
+[Watch the demo recording (MP4, 1:49)](docs/sweety-demo.mp4)
+
 ## Tech Stack
 
 - **Backend:** Node.js, Express 5, PostgreSQL (`pg`), bcrypt, JWT, Helmet, CORS, Rate Limiting
